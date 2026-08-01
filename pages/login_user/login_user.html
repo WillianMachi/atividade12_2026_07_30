@@ -7,19 +7,66 @@
     <title>Faça seu Login!</title>
 </head>
 
-<body style="background-color: rgb(21, 21, 21); color: rgb(70, 70, 200);">
+<body>
     <header>
+        <h1>Realize seu login</h1>
+        <hr>
 
-
+        <p>Caso não possua uma conta registrada,
+            <br>
+            cadastre-se clicando no botão abaixo!
+        </p>
+        <a href="../cadastro_user/cadastro_user.html">
+            <button>Cadastrar</button>
+        </a>
+        <hr>
     </header>
 
     <main>
+        <h2>Informe os seguintes dados para realizar o login:</h2>
 
+        <form onsubmit="alert('Dados enviados com sucesso!')" action="../../index.html">
 
+            <p>
+                E-mail
+            </p>
+            <input required placeholder="Digite seu e-mail" type="email">
+
+            <p>
+                Senha
+            </p>
+            <input required placeholder="Digite sua senha" type="password">
+
+            <br>
+            <br>
+            <button type="submit">
+                Login
+            </button>
+        </form>
     </main>
 
     <footer>
+        <hr>
+        <h3>Links de apoio</h3>
 
+        <p>Caso não possua uma conta registrada,
+            <br>
+            cadastre-se clicando no botão abaixo!
+        </p>
+        <a href="../cadastro_user/cadastro_user.html">
+            <button>Cadastrar</button>
+        </a>
+
+
+        <p>Esqueceu sua senha?
+            <br>
+            não se preocupe! clique no botão abaixo para redefini-la
+        </p>
+        <a href="../forgot_password/user_forgot_password.html">
+            <button>
+                Esqueci minha senha!
+            </button>
+        </a>
 
     </footer>
 </body>
