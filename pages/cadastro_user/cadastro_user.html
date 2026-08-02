@@ -4,21 +4,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Faça seu Cadastro!</title>
+    <title>Cadastro</title>
 </head>
 
-<body style="background-color: rgb(21, 21, 21); color: rgb(70, 70, 200);">
+<body>
     <header>
+        <h1>Faça seu cadastro</h1>
+        <hr>
 
+        <section>
+            Caso já possua uma conta registrada,
+            <br>
+            faça login clicando no botão abaixo:
+            <nav>
+                <a href="../login_user/login_user.html">
+                    <button>
+                        Login
+                    </button>
+                </a>
+            </nav>
+        </section>
+        <hr>
     </header>
 
-    <main>
+
+
+    <main align="center">
+        <form onsubmit="alert('dados envidados com sucesso')" action="../../index.html">
+            <h2> Informe os seguintes dados para realizar o cadastro: </h2>
+            <p>
+                Nome Completo
+            </p>
+            <input required placeholder="Nome completo aqui" type="text">
+
+            <p>
+                E-mail
+            </p>
+            <input required placeholder="Digite seu e-mail" type="email">
+
+            <p>
+                Senha
+            </p>
+            <input required placeholder="Crie sua senha" type="password">
+
+            <p>
+                Confirme sua senha
+            </p>
+            <input required placeholder="Confirmar senha" type="password">
+
+            <p>
+                RG
+            </p>
+            <input required placeholder="Digite seu RG" type="number">
+
+            <p>
+                CPF
+            </p>
+            <input required placeholder="Digite seu CPF" type="number">
+
+            <p>
+                Endereço
+            </p>
+            <input required placeholder="Informe seu endereço" type="text">
+
+            <p>
+                CEP
+            </p>
+            <input required placeholder="Informe seu CEP" type="text">
+
+            <p>
+                Cidade
+            </p>
+            <input required placeholder="Informe sua cidade" type="text">
+
+            <p>
+                Estado
+            </p>
+            <input required placeholder="Informe seu estado" type="text">
+
+            <p>
+                País
+            </p>
+            <input required placeholder="Informe seu País" type="text">
+
+            <p>
+                Data de Nascimento
+            </p>
+            <input required type="date">
+
+            <br>
+            <br>
+            <button type="submit">
+                Enviar dados
+            </button>
+        </form>
 
     </main>
 
+
+
     <footer>
+        <hr>
+        <h3>Links de apoio</h3>
+
+        <section>
+            Caso já possua uma conta registrada,
+            <br>
+            faça login clicando no botão abaixo
+            <nav>
+                <a href="../login_user/login_user.html">
+                    <button>
+                        Login
+                    </button>
+                </a>
+            </nav>
+        </section>
+
+        <section>
+            <a href="../forgot_password/user_forgot_password.html">Esqueci minha senha</a>
+        </section>
 
     </footer>
+
 </body>
 
 </html>
