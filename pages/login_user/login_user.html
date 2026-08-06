@@ -5,48 +5,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Faça seu Login!</title>
+
+    <link rel="stylesheet" href="../../styles/login_user.css">
 </head>
 
 <body>
-    <header>
-        <h1>Realize seu login</h1>
-        <hr>
-
-        <p>Caso não possua uma conta registrada,
-            <br>
-            cadastre-se clicando no botão abaixo!
-        </p>
-        <a href="../cadastro_user/cadastro_user.html">
-            <button>Cadastrar</button>
-        </a>
-        <hr>
-    </header>
 
     <main>
-        <h2>Informe os seguintes dados para realizar o login:</h2>
 
-        <form onsubmit="alert('Dados enviados com sucesso!')" action="../../index.html">
 
-            <p>
-                E-mail
-            </p>
-            <input required placeholder="Digite seu e-mail" type="email">
+        <section id="main-login">
 
-            <p>
-                Senha
-            </p>
-            <input required placeholder="Digite sua senha" type="password">
+            <header>
+                <h1>Realize seu login</h1>
 
-            <br>
-            <br>
-            <button type="submit">
-                Login
-            </button>
-        </form>
+                <p>Caso não possua uma conta registrada,
+                    <br>
+                    cadastre-se clicando no botão abaixo!
+                </p>
+
+                <nav>
+                    <a href="../cadastro_user/cadastro_user.html">
+                        <button>Cadastrar</button>
+                    </a>
+                </nav>
+            </header>
+
+
+
+            <h2>Informe os seguintes dados para realizar o login:</h2>
+
+            <form onsubmit="alert('Dados enviados com sucesso!')" action="../../index.html">
+
+                <p>
+                    E-mail
+                </p>
+                <input class="input-form-login" required placeholder="Digite seu e-mail" type="email">
+
+                <p>
+                    Senha
+                </p>
+                <input class="input-form-login" required placeholder="Digite sua senha" type="password">
+
+                <br>
+                <br>
+                <button id="btn-log" type="submit">
+                    Login
+                </button>
+            </form>
+
+        </section>
     </main>
 
     <footer>
-        <hr>
         <h3>Links de apoio</h3>
 
         <p>Caso não possua uma conta registrada,
@@ -57,6 +68,7 @@
             <button>Cadastrar</button>
         </a>
 
+        <br>
 
         <p>Esqueceu sua senha?
             <br>

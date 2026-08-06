@@ -1,0 +1,101 @@
+body {
+    background: black;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main {
+    background-color: rgb(55, 55, 55);
+    color: rgb(120, 136, 255);
+    display: flex;
+    justify-content: center;
+    border-radius: 30px;
+    padding: 6px;
+    gap: 6px;
+    justify-content: center;
+    align-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 8px;
+    border-radius: 30px;
+
+}
+
+#main-cadastro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#first-half {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#second-half {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+#btn-cadastro {
+    border: none;
+    background-color: rgb(89, 89, 89);
+    border-radius: 10px;
+    height: 40px;
+    width: 150px;
+    cursor: pointer;
+
+    font-weight: 800;
+
+}
+
+button {
+    border: none;
+    background-color: rgb(196, 197, 255);
+    color: black;
+    border-radius: 10px;
+
+    height: 30px;
+    width: 250px;
+    font-weight: 800;
+    cursor: pointer;
+
+}
+
+.input-form-cadastro {
+    background-color: rgb(59, 59, 59);
+    font-weight: 850;
+    border: none;
+    border-radius: 10px;
+
+    height: 30px;
+    width: 150px;
+
+}
+
+footer {
+    background-color: rgb(55, 55, 55);
+    color: rgb(120, 136, 255);
+    display: flex;
+    flex-flow: column balance;
+    align-items: center;
+    align-content: space-around;
+
+    border-radius: 30px;
+    padding: 16px;
+    gap: 5px;
+}
