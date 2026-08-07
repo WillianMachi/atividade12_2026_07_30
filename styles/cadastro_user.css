@@ -78,11 +78,9 @@ button {
 
 .input-form-cadastro {
     background-color: rgb(59, 59, 59);
-    color: aliceblue;
     font-weight: 850;
     border: none;
     border-radius: 10px;
-    border-style: groove;
 
     height: 30px;
     width: 150px;
@@ -90,7 +88,6 @@ button {
 }
 
 footer {
-    margin: 5px;
     background-color: rgb(55, 55, 55);
     color: rgb(120, 136, 255);
     display: flex;
